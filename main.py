@@ -7,6 +7,9 @@ the stock charger plea: 47 open tabs and the owner's 2 a.m.
 decisions are the real cause of death, and 1% battery is framed
 as a resignation, not a tragedy. Short, specific, first-read.
 Stdlib only; writes to $MAKEFUN_OUTPUT_DIR/entry.txt and prints.
+Revision after the first gate test: local run wrote 84 chars
+including the newline, inside the 120 cap, so the wording
+ships exactly as written.
 """
 
 import os
